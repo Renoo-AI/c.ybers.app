@@ -1,0 +1,5 @@
+{
+  "name": "SENTINEL",
+  "description": "A high-stakes cybersecurity training platform with cross-device synchronization, real-time progression, and an advanced agent economy.",
+  "requestFramePermissions": ["camera"]
+}
